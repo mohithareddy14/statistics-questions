@@ -1,40 +1,74 @@
 # Statistical Analysis Practice Assignment (Python-Based)
 
 ## Project Overview
-This project focuses on applying statistical concepts to real-world numerical datasets using Python. It helps understand and analyze data through statistical calculations and techniques.
+This assignment focuses on applying basic statistical concepts to real-world datasets using manual calculations and Python-style calculations.
 
-## Objectives
-- Calculate Mean, Median, and Mode.
-- Find Variance and Standard Deviation.
-- Calculate Quartiles and Interquartile Range (IQR).
-- Identify outliers using the IQR method.
-- Understand and analyze different datasets.
+## Objective
+To understand and practice statistical measures such as:
+- Mean
+- Variance
+- Standard Deviation
+- Quartiles (Q1 and Q3)
+- Interquartile Range (IQR)
+- Outlier Detection
+- Z-Score
 
-## Concepts Covered
-1. Mean
-2. Median
-3. Mode
-4. Variance
-5. Standard Deviation
-6. Quartiles
-7. Interquartile Range (IQR)
-8. Outlier Detection
+## Assignment Questions
+The assignment contains 15 questions based on different real-world scenarios:
 
-## Technologies Used
+1. Student Marks
+2. Employee Salaries
+3. Daily Sales
+4. Production Units
+5. Student Attendance
+6. Basic Outlier Detection
+7. Employee Age
+8. Product Prices
+9. House Prices
+10. Delivery Time
+11. Comparison of Standard Deviation
+12. Effect of Outliers
+13. Outlier Replacement
+14. Z-Score Outlier Detection
+15. Real-Time Business Problem
+
+## Tools and Technologies
 - Python
+- Jupyter Notebook / Google Colab
 - NumPy
-- Statistics Module
+- Basic Statistical Formulas
 
-## Applications
-Statistical analysis is useful in:
-- Education
-- Human Resources
-- Sales Analysis
-- Manufacturing
-- E-commerce
+## Statistical Formulas
+
+**Mean:**
+Mean = Sum of all values / Number of values
+
+**Variance:**
+Variance = Sum of squared deviations / Number of values
+
+**Standard Deviation:**
+Standard Deviation = Square root of Variance
+
+**Interquartile Range:**
+IQR = Q3 - Q1
+
+**Outlier Detection:**
+- Lower Bound = Q1 - 1.5 × IQR
+- Upper Bound = Q3 + 1.5 × IQR
+
+**Z-Score:**
+Z = (X - Mean) / Standard Deviation
 
 ## Learning Outcomes
-By completing this assignment, I learned how to perform statistical calculations, analyze numerical datasets, identify outliers, and understand data distribution using Python.
+- Understand basic statistical calculations.
+- Calculate mean, variance, and standard deviation.
+- Identify outliers using the IQR method.
+- Understand the effect of outliers on datasets.
+- Apply statistical concepts to real-world business problems.
 
 ## Conclusion
-This assignment provided practical knowledge of statistical analysis and improved my understanding of how statistical techniques are used in real-world data analysis.
+This assignment provides practical knowledge of statistical analysis and helps develop the skills required for data analysis. It demonstrates how statistical measures can be used to understand datasets, identify unusual values, and make better data-driven decisions.
+
+---
+**Author:** Your Name  
+**Project:** Statistical Analysis Practice Assignment
